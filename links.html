@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بلاغ · قوة الإطفاء العام</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0F2A52;--ink:#1d2433;--muted:#6b7587;--line:#e2e8f0;--bg:#f6f8fb}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+  header{background:var(--navy);color:#fff;text-align:center;padding:36px 20px 64px}
+  header img{width:92px;height:auto;display:block;margin:0 auto 14px}
+  header small{display:block;font-size:13px;opacity:.7;margin-bottom:4px}
+  header h1{font-size:30px;font-weight:700;line-height:1.3}
+  header p{font-size:15px;opacity:.85;margin-top:6px}
+  main{max-width:560px;margin:-40px auto 0;padding:0 16px 40px;display:grid;gap:16px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(15,42,82,.06)}
+  .head{display:flex;align-items:center;gap:12px;padding:16px 18px}
+  .num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px}
+  .head h2{font-size:18px;font-weight:700;color:var(--navy)}
+  .head p{font-size:13.5px;color:var(--muted);margin-top:2px}
+  .video{position:relative;aspect-ratio:16/9;background:#0b1626}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .btn{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 18px 18px;padding:14px;border-radius:12px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;font-size:16px}
+  .btn.ghost{background:#fff;color:var(--navy);border:1.5px solid var(--navy);margin-top:12px}
+  footer{text-align:center;font-size:12.5px;color:var(--muted);padding:8px 16px 32px}
+</style>
+</head>
+<body>
+<header>
+  <img src="emblem.png" alt="شعار بلاغ">
+  <small>قوة الإطفاء العام</small>
+  <h1>بلاغ</h1>
+  <p>من الرصد اليدوي.. إلى الإشعار الآلي</p>
+</header>
+<main>
+  <section class="card">
+    <div class="head"><span class="num">1</span><div><h2>الفيديو التعريفي</h2><p>فكرة بلاغ وطريقة عمله</p></div></div>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/4g2XzA5Wtd4?rel=0&playsinline=1" title="الفيديو التعريفي" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+    <a class="btn ghost" href="https://youtu.be/4g2XzA5Wtd4" target="_blank" rel="noopener">افتح في يوتيوب</a>
+  </section>
+  <section class="card">
+    <div class="head"><span class="num">2</span><div><h2>فيديو الإخطار</h2><p>خطوات الإخطار من الرصد إلى الاعتماد</p></div></div>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/iQ4xMe0N52s?rel=0&playsinline=1" title="فيديو الإخطار" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+    <a class="btn ghost" href="https://youtu.be/iQ4xMe0N52s" target="_blank" rel="noopener">افتح في يوتيوب</a>
+  </section>
+  <section class="card">
+    <div class="head"><span class="num">3</span><div><h2>جرّب التطبيق بنفسك</h2><p>النموذج التجريبي يفتح على جوالك مباشرة بدون تحميل · بيانات وهمية</p></div></div>
+    <a class="btn" href="./" target="_blank" rel="noopener">افتح النموذج التجريبي</a>
+  </section>
+</main>
+<footer>بلاغ · قوة الإطفاء العام</footer>
+</body>
+</html>
